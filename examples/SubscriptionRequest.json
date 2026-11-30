@@ -1,0 +1,578 @@
+{
+  "subscriptions": [
+    {
+      "id": "feed/25",
+      "title": "Authentik",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/goauthentik/authentik/releases.atom",
+      "htmlUrl": "https://github.com/goauthentik/authentik/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=afed8327",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/48",
+      "title": "beszel",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/henrygd/beszel/releases.atom",
+      "htmlUrl": "https://github.com/henrygd/beszel/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=3f21df7b",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/17",
+      "title": "Caddy",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/caddyserver/caddy/releases.atom",
+      "htmlUrl": "https://github.com/caddyserver/caddy/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=5a46011c",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/22",
+      "title": "certwarden @ca",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/gregtwallace/certwarden/releases.atom",
+      "htmlUrl": "https://github.com/gregtwallace/certwarden/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=fe6e51d9",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/41",
+      "title": "cryptpad",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/cryptpad/cryptpad/releases.atom",
+      "htmlUrl": "https://github.com/cryptpad/cryptpad/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=42e848dc",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/42",
+      "title": "cryptpad／sso",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/cryptpad/sso/releases.atom",
+      "htmlUrl": "https://github.com/cryptpad/sso/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=425aab2e",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/9",
+      "title": "Dendrite",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/matrix-org/dendrite/releases.atom",
+      "htmlUrl": "https://github.com/matrix-org/dendrite/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=c3623dd3",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/45",
+      "title": "deuxfleurs／garage",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://git.deuxfleurs.fr/Deuxfleurs/garage/releases.rss",
+      "htmlUrl": "https://git.deuxfleurs.fr/Deuxfleurs/garage/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=d8e88b69",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/3",
+      "title": "DMARC-SMTPTLS-Reports",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/antedebaas/Viesti-Reports/releases.atom",
+      "htmlUrl": "https://github.com/antedebaas/DMARC-SMTPTLS-Reports/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=6faa5ec6",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/18",
+      "title": "Forgejo",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://codeberg.org/forgejo/forgejo/releases.rss",
+      "htmlUrl": "https://codeberg.org/forgejo/forgejo/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=2293664b",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/50",
+      "title": "Forgejo runner",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://code.forgejo.org/forgejo/runner/releases.atom",
+      "htmlUrl": "https://code.forgejo.org/forgejo/runner/branch/main",
+      "iconUrl": "https://rss.example.com/f.php?h=3af13e24",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/30",
+      "title": "FreshRSS",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/FreshRSS/FreshRSS/releases.atom",
+      "htmlUrl": "https://github.com/FreshRSS/FreshRSS/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=4541400a",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/36",
+      "title": "GitLab",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://docs.gitlab.com/releases/all-releases.xml",
+      "htmlUrl": "https://about.gitlab.com/releases/categories/releases/",
+      "iconUrl": "https://rss.example.com/f.php?h=ede55133",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/38",
+      "title": "gitlab-runner",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://gitlab.com/gitlab-org/gitlab-runner/-/releases.atom",
+      "htmlUrl": "https://gitlab.com/gitlab-org/gitlab-runner/-/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=a326680b",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/32",
+      "title": "Grafana",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/grafana/grafana/releases.atom",
+      "htmlUrl": "https://github.com/grafana/grafana/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=110e1a36",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/6",
+      "title": "Healthchecks",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/healthchecks/healthchecks/releases.atom",
+      "htmlUrl": "https://github.com/healthchecks/healthchecks/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=53bb5df7",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/20",
+      "title": "Immich",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/immich-app/immich/releases.atom",
+      "htmlUrl": "https://github.com/immich-app/immich/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=dcbee6c2",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/19",
+      "title": "Jellyfin",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/jellyfin/jellyfin/releases.atom",
+      "htmlUrl": "https://github.com/jellyfin/jellyfin/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=17bb64fc",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/33",
+      "title": "k3s",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/k3s-io/k3s/releases.atom",
+      "htmlUrl": "https://github.com/k3s-io/k3s/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=7cbfa9cd",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/40",
+      "title": "KittenTTS",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/KittenML/KittenTTS/releases.atom",
+      "htmlUrl": "https://github.com/KittenML/KittenTTS/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=f991fc8e",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/8",
+      "title": "Mailcow",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/mailcow/mailcow-dockerized/releases.atom",
+      "htmlUrl": "https://github.com/mailcow/mailcow-dockerized/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=9a0e421a",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/31",
+      "title": "Mattermost",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/mattermost/mattermost/releases.atom",
+      "htmlUrl": "https://github.com/mattermost/mattermost/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=a4337b68",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/5",
+      "title": "Mealie",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/mealie-recipes/mealie/releases.atom",
+      "htmlUrl": "https://github.com/mealie-recipes/mealie/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=56bcb54d",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/44",
+      "title": "MikroTik RouterOS Stable",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://download.mikrotik.com/routeros/latest-stable.rss",
+      "htmlUrl": "https://mikrotik.com/download",
+      "iconUrl": "https://rss.example.com/f.php?h=c25ea440",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/2",
+      "title": "Nextcloud",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/nextcloud/server/releases.atom",
+      "htmlUrl": "https://github.com/nextcloud/server/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=8324178d",
+      "frss:priority": "category"
+    },
+    {
+      "id": "feed/15",
+      "title": "ntfy.sh",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/binwiederhier/ntfy/releases.atom",
+      "htmlUrl": "https://github.com/binwiederhier/ntfy/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=0dbee99d",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/37",
+      "title": "OPNsense Releases",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://forum.opnsense.org/index.php?board=11.0;type=rss;action=.xml",
+      "htmlUrl": "https://forum.opnsense.org/index.php?board=11.0",
+      "iconUrl": "https://rss.example.com/f.php?h=beb62171",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/28",
+      "title": "paperless-ngx",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/paperless-ngx/paperless-ngx/releases.atom",
+      "htmlUrl": "https://github.com/paperless-ngx/paperless-ngx/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=b187b87c",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/46",
+      "title": "phpipam",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/phpipam/phpipam/releases.atom",
+      "htmlUrl": "https://github.com/phpipam/phpipam/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=612a03b1",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/47",
+      "title": "pocket-id",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/pocket-id/pocket-id/releases.atom",
+      "htmlUrl": "https://github.com/pocket-id/pocket-id/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=51501b3a",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/4",
+      "title": "Postal",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/postalserver/postal/releases.atom",
+      "htmlUrl": "https://github.com/postalserver/postal/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=2991313e",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/35",
+      "title": "Proxmox",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://my.proxmox.com/en/announcements/rss",
+      "htmlUrl": "https://my.proxmox.com/index.php/en/announcements",
+      "iconUrl": "https://rss.example.com/f.php?h=f4a13ea1",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/39",
+      "title": "s.to Downloader (sdl)",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/Funami580/sdl/releases.atom",
+      "htmlUrl": "https://github.com/Funami580/sdl/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=66e7b98e",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/51",
+      "title": "Tandoor",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/TandoorRecipes/recipes/releases.atom",
+      "htmlUrl": "https://github.com/TandoorRecipes/recipes/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=ca4689f2",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/43",
+      "title": "TecharoHQ／anubis",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/TecharoHQ/anubis/releases.atom",
+      "htmlUrl": "https://github.com/TecharoHQ/anubis/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=88ca7925",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/21",
+      "title": "Umami (@arm01vp)",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/umami-software/umami/releases.atom",
+      "htmlUrl": "https://github.com/umami-software/umami/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=81ae2121",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/23",
+      "title": "uptime-kuma",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/louislam/uptime-kuma/releases.atom",
+      "htmlUrl": "https://github.com/louislam/uptime-kuma/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=22cb4fcc",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/14",
+      "title": "Vaultwarden",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/dani-garcia/vaultwarden/releases.atom",
+      "htmlUrl": "https://github.com/dani-garcia/vaultwarden/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=6b0f2a38",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/26",
+      "title": "Zabbix",
+      "categories": [
+        {
+          "id": "user/-/label/Application Releases",
+          "label": "Application Releases"
+        }
+      ],
+      "url": "https://github.com/zabbix/zabbix-docker/releases.atom",
+      "htmlUrl": "https://github.com/zabbix/zabbix-docker/releases",
+      "iconUrl": "https://rss.example.com/f.php?h=32a96e44",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/13",
+      "title": "jwz.org",
+      "categories": [
+        {
+          "id": "user/-/label/Tech-Blogs",
+          "label": "Tech-Blogs"
+        }
+      ],
+      "url": "https://cdn.jwz.org/blog/feed/",
+      "htmlUrl": "https://www.jwz.org/blog/",
+      "iconUrl": "https://rss.example.com/f.php?h=8243fc7e",
+      "frss:priority": "main"
+    },
+    {
+      "id": "feed/12",
+      "title": "Krebs on Security",
+      "categories": [
+        {
+          "id": "user/-/label/Tech-Blogs",
+          "label": "Tech-Blogs"
+        }
+      ],
+      "url": "https://krebsonsecurity.com/feed/",
+      "htmlUrl": "https://krebsonsecurity.com/",
+      "iconUrl": "https://rss.example.com/f.php?h=dc5bd61f",
+      "frss:priority": "main"
+    }
+  ]
+}

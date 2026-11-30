@@ -1,0 +1,79 @@
+version: '3'
+
+vars:
+  BINARY_NAME: freshrss-keyword-notifier
+  BUILD_DIR: bin
+  COVERAGE_FILE: coverage.out
+  MAIN_FILE: main.go
+
+tasks:
+  default:
+    desc: Listet alle verfügbaren Tasks auf
+    cmds:
+      - task --list
+    silent: true
+
+  build:
+    desc: Baut das Go-Binary
+    sources:
+      - '**/*.go'
+      - go.mod
+      - go.sum
+    generates:
+      - '{{.BUILD_DIR}}/{{.BINARY_NAME}}'
+    cmds:
+      - mkdir -p {{.BUILD_DIR}}
+      - go build -v -o {{.BUILD_DIR}}/{{.BINARY_NAME}} {{.MAIN_FILE}}
+
+  run:
+    desc: Führt die Anwendung mit 'go run' aus
+    cmds:
+      - go run {{.MAIN_FILE}}
+
+  test:
+    desc: Führt alle Tests mit Race-Detector aus
+    cmds:
+      - go test -v -race ./...
+
+  test:coverage:
+    desc: Führt Tests mit Coverage-Report aus
+    cmds:
+      - go test -v -race -coverprofile={{.COVERAGE_FILE}} -covermode=atomic ./...
+      - go tool cover -func={{.COVERAGE_FILE}}
+
+  test:coverage:html:
+    desc: Öffnet den Coverage-Report im Browser
+    deps:
+      - test:coverage
+    cmds:
+      - go tool cover -html={{.COVERAGE_FILE}}
+
+  lint:
+    desc: Führt statische Code-Analyse aus (go vet und optional golangci-lint)
+    cmds:
+      - go vet ./...
+      - cmd: 'if command -v golangci-lint >/dev/null 2>&1; then golangci-lint run; else echo "Hinweis: golangci-lint nicht installiert, nur go vet ausgeführt"; fi'
+        silent: true
+
+  fmt:
+    desc: Formatiert den Go-Code
+    cmds:
+      - go fmt ./...
+
+  tidy:
+    desc: Räumt Go-Module auf und verifiziert Abhängigkeiten
+    cmds:
+      - go mod tidy
+      - go mod verify
+
+  clean:
+    desc: Entfernt Build-Artefakte und Coverage-Dateien
+    cmds:
+      - rm -rf {{.BUILD_DIR}} {{.COVERAGE_FILE}}
+
+  check:
+    desc: Führt Formatierung, Linting und Tests aus (CI-Pipeline-Simulation)
+    cmds:
+      - task: fmt
+      - task: lint
+      - task: test
